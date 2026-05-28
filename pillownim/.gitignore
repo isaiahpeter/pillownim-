@@ -1,0 +1,26 @@
+# Nim compilation artifacts
+nimcache/
+*.out
+*.o
+*.exe
+*.so
+*.dll
+*.dylib
+
+# Generated documentation
+docs/
+htmldocs/
+
+# Example images (keep only small test images you commit explicitly)
+*.jpg
+*.png
+!tests/small_test.png   # if you commit a specific test image
+
+# Editor junk
+*.swp
+.idea/
+.DS_Store
+
+# Test binaries
+tests/test_*
+!tests/*.nim
